@@ -1,0 +1,80 @@
+:root {
+    --soft-blue: #e3f2fd;
+    --dark-blue: #2c3e50;
+    --text-color: #333;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: var(--text-color);
+    background-color: #fff;
+    overflow-x: hidden;
+}
+
+h1, h2, .navbar-brand {
+    font-family: 'Playfair Display', serif;
+}
+
+/* Hero Section Styling */
+.hero-section {
+    background-color: var(--soft-blue);
+    height: 90vh;
+    background-image: url('asset/1.jpg'); /* Placeholder image */
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+/* Membuat background biru lembut transparan di atas gambar jika perlu */
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(227, 242, 253, 0.7); 
+}
+
+.content-box {
+    position: relative;
+    z-index: 2;
+}
+
+/* Image styling */
+.image-placeholder img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.image-placeholder img:hover {
+    transform: scale(1.02);
+}
+
+/* Promo section mimicking the bottom blue area */
+.promo-section {
+    background-color: #90caf9; /* Soft blue focus */
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+}
+
+/* Buttons */
+.btn-dark {
+    background-color: var(--dark-blue);
+    border: none;
+}
+
+.btn-dark:hover {
+    background-color: #1a252f;
+}
+
+/* Spacing & Utilities */
+.navbar-brand {
+    letter-spacing: 2px;
+}
+
+.nav-link {
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin: 0 10px;
+}
